@@ -10,6 +10,14 @@
 
 A clean three-page CV for medical students. Lists education, honors, work, volunteer and leadership roles, teaching, research, publications, presentations, memberships and interests. Dates sit on the right and organizations are in italics. Good for residency applications.
 
+## Who this is for
+
+Students and graduates of University of Utah School of Medicine (UTAH) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+University of Utah School of Medicine resume template, University of Utah School of Medicine resume, University of Utah School of Medicine CV, UTAH resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
